@@ -1,5 +1,30 @@
 # Guia de migração: CoxaUI React
 
+## 1.2 → 1.3
+
+**Nada a fazer no código, mas a letra muda.** A interface passa da fonte do sistema (Segoe UI no Windows) para a **Coxa Sans**, a fonte do clube. Nenhuma classe ou prop mudou. As fontes vêm no pacote e o `style.css` aponta para elas: o empacotador do app copia os arquivos sozinho.
+
+### O que conferir ao atualizar
+
+- **Larguras apertadas.** A Coxa Sans é cerca de 9% mais larga que a Segoe UI. Olhe tabelas com muitas colunas, barras de botões, abas e textos com `white-space: nowrap`.
+- **Números em coluna.** Nesta versão da fonte os algarismos não têm largura fixa (o 1 é mais estreito), e `font-variant-numeric: tabular-nums` não tem efeito. Alinhe as colunas de valores à direita.
+- **`font-family` no CSS do app.** Onde o app escreve o nome de uma fonte (`"Segoe UI"`, `Arial`…), esse trecho continua na fonte antiga e passa a destoar. Troque por `var(--font-sans)`.
+- **Content-Security-Policy.** O navegador busca as fontes no próprio endereço do app: a política precisa de `font-src 'self'`.
+
+### Para manter a fonte do sistema
+
+Se um app ainda não pode mudar, uma linha no CSS dele, depois do `coxa-ui-react/style.css`, resolve. Os títulos acompanham:
+
+```css
+:root { --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+```
+
+### Recursos novos (opcionais)
+
+- `var(--font-serif)` ou a classe `.text-serif`: Coxa Serif, para destaques.
+- `:root { --font-title: var(--font-serif); }`: põe todos os títulos do app em Coxa Serif.
+- `coxa-ui-react/fonts/*`: os arquivos WOFF2, para pré-carregar um peso.
+
 ## 1.1 → 1.2
 
 **Nada a fazer no código, mas o visual muda.** Nenhuma classe ou prop mudou, e apps com `"coxa-ui-react": "^1.1.0"` recebem a 1.2 no próximo `npm install`. A diferença é que o layout novo é o padrão da 1.2, sem prop e sem atributo no HTML: o app muda de cara ao atualizar.

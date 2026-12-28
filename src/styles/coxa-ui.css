@@ -86,9 +86,14 @@
   --code-bg:  #1e1e1e;
   --code-txt: #d4d4d4;
 
-  /* Typography */
-  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  /* Typography: a família do clube (os @font-face estão em coxa-fonts.css).
+     Coxa Sans é a fonte da interface inteira, títulos incluídos. Coxa Serif fica à mão
+     para destaques (--font-serif) e para o app que quiser os títulos nela (--font-title).
+     As fontes do sistema ficam de reserva enquanto o arquivo carrega. */
+  --font-sans:  "Coxa Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Coxa Serif", Georgia, "Times New Roman", serif;
+  --font-title: var(--font-sans);
+  --font-mono:  "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
 
   /* Radius */
   --radius:    12px;
@@ -429,7 +434,7 @@ header {
 .hdr-page   { display: flex; align-items: center; gap: 9px; color: var(--hdr-text); min-width: 0; overflow: hidden; }
 .hdr-page i.ti { font-size: 1.3rem; flex-shrink: 0; color: var(--primary); }
 .hdr-page-txt  { display: flex; flex-direction: column; min-width: 0; overflow: hidden; }
-.hdr-page-title { font-size: .98rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--hdr-text); }
+.hdr-page-title { font-family: var(--font-title); font-size: .98rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--hdr-text); }
 .hdr-page-desc  { font-size: .71rem; color: var(--hdr-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 1px; }
 .hdr-right { display: flex; align-items: center; gap: 6px; margin-left: auto; flex-shrink: 0; }
 .hdr-clock { font-size: .88rem; font-weight: 700; color: var(--hdr-muted); letter-spacing: .5px; padding: 0 6px; font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -461,7 +466,9 @@ footer {
 .overlay.open { display: block; }
 
 /* ── 8. Typography ────────────────────────────────────────────── */
-h1, h2, h3, h4, h5, h6 { color: var(--text); line-height: 1.25; }
+h1, h2, h3, h4, h5, h6 { color: var(--text); line-height: 1.25; font-family: var(--font-title); }
+/* o toast do SweetAlert2 põe a mensagem num <h2>: é texto corrido, não título */
+.swal2-toast .swal2-title { font-family: var(--font-sans); }
 .pg-hdr { margin-bottom: 22px; }
 .pg-hdr h1 { font-size: 1.42rem; color: var(--primary); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .pg-hdr p  { color: var(--text3); margin-top: 4px; font-size: .86rem; }
@@ -487,6 +494,8 @@ html.dark .pg-hdr h1   { color: #6ee7b7; }
 .text-bold     { font-weight: 700; }
 .text-upper    { text-transform: uppercase; letter-spacing: .5px; }
 .text-mono     { font-family: var(--font-mono); }
+.text-sans     { font-family: var(--font-sans); }
+.text-serif    { font-family: var(--font-serif); }
 .divider-lbl {
   display: flex; align-items: center; gap: 10px;
   color: var(--text3); font-size: .74rem; font-weight: 600;
@@ -986,7 +995,7 @@ html.dark .pending-banner { background: var(--orange-bg); color: var(--orange-tx
 .modal-box.modal-lg   { max-width: 680px; }
 .modal-box.modal-xl   { max-width: 920px; }
 .modal-box.modal-full { max-width: 96vw; width: 96vw; height: 92vh; }
-.modal-title  { font-size: 1.06rem; font-weight: 700; color: var(--primary); margin-bottom: 18px; display: flex; align-items: center; gap: 8px; }
+.modal-title  { font-family: var(--font-title); font-size: 1.06rem; font-weight: 700; color: var(--primary); margin-bottom: 18px; display: flex; align-items: center; gap: 8px; }
 html.dark .modal-title { color: #6ee7b7; }
 .modal-close  { margin-left: auto; background: none; border: none; cursor: pointer; color: var(--text3); font-size: 1.1rem; padding: 2px; }
 .modal-close:hover { color: var(--text); }

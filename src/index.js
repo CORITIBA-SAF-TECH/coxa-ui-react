@@ -1,10 +1,11 @@
 /* ══════════════════════════════════════════════════════════════════
    CoxaUI React: Coritiba Foot Ball Club Internal Design System
    ══════════════════════════════════════════════════════════════════ */
+import './styles/coxa-fonts.css';    /* Coxa Sans e Coxa Serif, a família tipográfica do clube */
 import './styles/coxa-ui.css';
 import './styles/coxa-ui-1.2.css';   /* componentes novos + o layout da biblioteca (já vem ligado) */
 
-export const COXAUI_REACT_VERSION = '1.2.0';
+export const COXAUI_REACT_VERSION = '1.3.0';
 
 /* Layout */
 export { AppLayout, ContentCol, Overlay, Main, useSidebar, useCoxaLayout } from './components/AppLayout.jsx';

@@ -1,0 +1,166 @@
+{
+  "familias": [
+    {
+      "nome": "Coxa Sans",
+      "versao": "1.3.0",
+      "copyright": "© 2026 Coritiba Foot Ball Club",
+      "pacote": "Coxa-Sans-1.3.0.zip",
+      "bytes_pacote": 801605,
+      "fontes": [
+        {
+          "arquivo": "CoxaSans-Light.woff2",
+          "estilo": "Light",
+          "peso": 300,
+          "italico": false,
+          "origem": "CoxaSans-Light.otf",
+          "sha256_origem": "6faad33ad748652fb92afdea33f694ecf394a48b6f7fd3add1b1ae7204fb357d",
+          "bytes": 57816
+        },
+        {
+          "arquivo": "CoxaSans-LightItalic.woff2",
+          "estilo": "Light Italic",
+          "peso": 300,
+          "italico": true,
+          "origem": "CoxaSans-LightItalic.otf",
+          "sha256_origem": "0cf0c9b3a750811a2fe9fbc64ea0f76d20729d3a721b781a4d0b95ac60d01d04",
+          "bytes": 60072
+        },
+        {
+          "arquivo": "CoxaSans-Regular.woff2",
+          "estilo": "Regular",
+          "peso": 400,
+          "italico": false,
+          "origem": "CoxaSans-Regular.otf",
+          "sha256_origem": "cc565432649557d8dd1ef6782d2d32db863676fba3803c5a260f96d0c9d98f41",
+          "bytes": 58320
+        },
+        {
+          "arquivo": "CoxaSans-Italic.woff2",
+          "estilo": "Italic",
+          "peso": 400,
+          "italico": true,
+          "origem": "CoxaSans-Italic.otf",
+          "sha256_origem": "cd6d70474111109a875389006dc5de8ff850546487f309b9ef8a8bdcb55d7a26",
+          "bytes": 61372
+        },
+        {
+          "arquivo": "CoxaSans-Semibold.woff2",
+          "estilo": "Semibold",
+          "peso": 600,
+          "italico": false,
+          "origem": "CoxaSans-Semibold.otf",
+          "sha256_origem": "7a17e752bed8783a93926e0ead0700b680118910dfebc6cf2966eb839ab5ac50",
+          "bytes": 62776
+        },
+        {
+          "arquivo": "CoxaSans-SemiboldItalic.woff2",
+          "estilo": "Semibold Italic",
+          "peso": 600,
+          "italico": true,
+          "origem": "CoxaSans-SemiboldItalic.otf",
+          "sha256_origem": "5f19ef99b7f4475ca8f4588ba5bcec76f014340c19d4512bf53eb5fcb93cc13c",
+          "bytes": 65824
+        },
+        {
+          "arquivo": "CoxaSans-Bold.woff2",
+          "estilo": "Bold",
+          "peso": 700,
+          "italico": false,
+          "origem": "CoxaSans-Bold.otf",
+          "sha256_origem": "106b7a30614b78ddf795b4f3d4792bdf52b15cb48a46ab9ad06f538038722acf",
+          "bytes": 63072
+        },
+        {
+          "arquivo": "CoxaSans-BoldItalic.woff2",
+          "estilo": "Bold Italic",
+          "peso": 700,
+          "italico": true,
+          "origem": "CoxaSans-BoldItalic.otf",
+          "sha256_origem": "83d5dc9cf70a27bccdffa9f61516a6b2923249f323ae6f03be21428c998a026a",
+          "bytes": 66152
+        },
+        {
+          "arquivo": "CoxaSans-Black.woff2",
+          "estilo": "Black",
+          "peso": 900,
+          "italico": false,
+          "origem": "CoxaSans-Black.otf",
+          "sha256_origem": "e5fbd372a2409e5f6b2d81757f7f6dc13c8f588c933bb25bf6a0faf8bf7878e7",
+          "bytes": 70084
+        },
+        {
+          "arquivo": "CoxaSans-BlackItalic.woff2",
+          "estilo": "Black Italic",
+          "peso": 900,
+          "italico": true,
+          "origem": "CoxaSans-BlackItalic.otf",
+          "sha256_origem": "ee650eb01d5418ca346f3afa7993cdaff68d6732037c3cbb0a0167f4fa2f4f55",
+          "bytes": 75176
+        }
+      ]
+    },
+    {
+      "nome": "Coxa Serif",
+      "versao": "1.2.0",
+      "copyright": "© 2026 Coritiba Foot Ball Club",
+      "pacote": "Coxa-Serif-1.2.0.zip",
+      "bytes_pacote": 588546,
+      "fontes": [
+        {
+          "arquivo": "CoxaSerif-Light.woff2",
+          "estilo": "Light",
+          "peso": 300,
+          "italico": false,
+          "origem": "CoxaSerif-Light.otf",
+          "sha256_origem": "ea92b479827d27c1948d99cd2f9e8d2a47022ab8723ffa5361aa7329b08c6c03",
+          "bytes": 76368
+        },
+        {
+          "arquivo": "CoxaSerif-LightItalic.woff2",
+          "estilo": "Light Italic",
+          "peso": 300,
+          "italico": true,
+          "origem": "CoxaSerif-LightItalic.otf",
+          "sha256_origem": "0dcf3dd343c41a1bf552606fc83091b2404a967194688389ac14f0b0dc60b979",
+          "bytes": 78604
+        },
+        {
+          "arquivo": "CoxaSerif-Regular.woff2",
+          "estilo": "Regular",
+          "peso": 400,
+          "italico": false,
+          "origem": "CoxaSerif-Regular.otf",
+          "sha256_origem": "8305a4145ec5d516ad51d1fb56019901c81e0dafaca7aa6c176126fc3059c42e",
+          "bytes": 48784
+        },
+        {
+          "arquivo": "CoxaSerif-Italic.woff2",
+          "estilo": "Italic",
+          "peso": 400,
+          "italico": true,
+          "origem": "CoxaSerif-Italic.otf",
+          "sha256_origem": "5d60fd67c88d3feb21ad167af7db30e1e3b88e4b7d49f025e8ab7896dcba538d",
+          "bytes": 52208
+        },
+        {
+          "arquivo": "CoxaSerif-Bold.woff2",
+          "estilo": "Bold",
+          "peso": 700,
+          "italico": false,
+          "origem": "CoxaSerif-Bold.otf",
+          "sha256_origem": "66ced6b9f8a7671b794205a0ceea05e6715f1e036e67a344032300ab664b424d",
+          "bytes": 76468
+        },
+        {
+          "arquivo": "CoxaSerif-BoldItalic.woff2",
+          "estilo": "Bold Italic",
+          "peso": 700,
+          "italico": true,
+          "origem": "CoxaSerif-BoldItalic.otf",
+          "sha256_origem": "5ef3769522e3603065eb7d0e4510c36085b63ed237de6a57a9fcf8451f5fb763",
+          "bytes": 79056
+        }
+      ]
+    }
+  ]
+}

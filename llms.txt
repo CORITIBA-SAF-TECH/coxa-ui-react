@@ -9,6 +9,7 @@ Este arquivo orienta assistentes de IA (Claude, Copilot, etc.) a construir aplic
 3. **Ícones** são do Tabler Icons v3, já carregados. Nos componentes passe só o nome (`icon="check"`); em markup solto use `<i className="ti ti-check" />`.
 4. **Importe o CSS uma vez** no entry da aplicação: `import 'coxa-ui-react/style.css'`.
 5. **Cores da marca:** primary `#006B3C` (verde), accent `#fad716` (amarelo), danger `#ea580c` (laranja). Header/rodapé são offwhite; a sidebar é verde (`#00544d`, Pantone 3305).
+6. **Fontes da marca:** a Coxa Sans é a fonte de toda a interface, títulos incluídos, e já vem carregada pelo CSS. A Coxa Serif também vem na biblioteca, mas só entra em destaque quando pedirem (`var(--font-serif)` ou a classe `.text-serif`). Não importe outra fonte (Google Fonts, Inter, Roboto…) nem escreva nome de fonte em `font-family`: use `var(--font-sans)`, `var(--font-serif)`, `var(--font-title)` ou `var(--font-mono)`, ou as classes `.text-sans`, `.text-serif` e `.text-mono`. Números ficam em Coxa Sans, e colunas de valores são alinhadas à direita.
 
 ## Instalação
 
@@ -555,6 +556,7 @@ if (ok) { /* … */ }
 - ❌ Esquecer de importar `coxa-ui-react/style.css`: sem ele nada tem estilo.
 - ❌ Colocar `<SidebarFooter>` fora da `<Sidebar>`: ele precisa estar dentro, após o `<SidebarScroll>`.
 - ❌ Definir cores manuais nos gráficos ou usar vermelho em qualquer lugar.
+- ❌ Importar outra fonte ou escrever `font-family: Arial` (ou qualquer nome de fonte) no CSS do app: as fontes são Coxa Sans e Coxa Serif, pelas variáveis `--font-*`.
 - ❌ Recriar layout com `<div>` e CSS próprio quando já há `AppLayout`/`ContentCol`/`Header`/`Footer`.
 - ❌ Tirar o ícone de um botão (`icon={false}`) sem que peçam, ou montar um botão "Cancelar" em markup solto sem o `ti ti-x`.
 - ❌ Usar `Modal` sem controlar `open`/`onClose` (ele é controlado, não gerencia estado interno).

@@ -1,0 +1,30 @@
+/* ══════════════════════════════════════════════════════════════════
+   Família tipográfica do Coritiba: Coxa Sans e Coxa Serif
+
+   Coxa Sans  → a fonte da interface, títulos incluídos (--font-sans, --font-title)
+   Coxa Serif → destaques (--font-serif)
+
+   Cada peso é um arquivo, e o navegador só baixa os que a tela usa.
+   Os arquivos e as versões estão em src/assets/fonts (ver fontes.json);
+   para trocar de versão, scripts/converter-fontes.py.
+   ══════════════════════════════════════════════════════════════════ */
+
+/* ── Coxa Sans: 300, 400, 600, 700 e 900, com itálico ── */
+@font-face { font-family: "Coxa Sans"; font-style: normal; font-weight: 300; font-display: swap; src: url("../assets/fonts/CoxaSans-Light.woff2") format("woff2"); }
+@font-face { font-family: "Coxa Sans"; font-style: italic; font-weight: 300; font-display: swap; src: url("../assets/fonts/CoxaSans-LightItalic.woff2") format("woff2"); }
+@font-face { font-family: "Coxa Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("../assets/fonts/CoxaSans-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Coxa Sans"; font-style: italic; font-weight: 400; font-display: swap; src: url("../assets/fonts/CoxaSans-Italic.woff2") format("woff2"); }
+@font-face { font-family: "Coxa Sans"; font-style: normal; font-weight: 600; font-display: swap; src: url("../assets/fonts/CoxaSans-Semibold.woff2") format("woff2"); }
+@font-face { font-family: "Coxa Sans"; font-style: italic; font-weight: 600; font-display: swap; src: url("../assets/fonts/CoxaSans-SemiboldItalic.woff2") format("woff2"); }
+@font-face { font-family: "Coxa Sans"; font-style: normal; font-weight: 700; font-display: swap; src: url("../assets/fonts/CoxaSans-Bold.woff2") format("woff2"); }
+@font-face { font-family: "Coxa Sans"; font-style: italic; font-weight: 700; font-display: swap; src: url("../assets/fonts/CoxaSans-BoldItalic.woff2") format("woff2"); }
+@font-face { font-family: "Coxa Sans"; font-style: normal; font-weight: 900; font-display: swap; src: url("../assets/fonts/CoxaSans-Black.woff2") format("woff2"); }
+@font-face { font-family: "Coxa Sans"; font-style: italic; font-weight: 900; font-display: swap; src: url("../assets/fonts/CoxaSans-BlackItalic.woff2") format("woff2"); }
+
+/* ── Coxa Serif: 300, 400 e 700, com itálico ── */
+@font-face { font-family: "Coxa Serif"; font-style: normal; font-weight: 300; font-display: swap; src: url("../assets/fonts/CoxaSerif-Light.woff2") format("woff2"); }
+@font-face { font-family: "Coxa Serif"; font-style: italic; font-weight: 300; font-display: swap; src: url("../assets/fonts/CoxaSerif-LightItalic.woff2") format("woff2"); }
+@font-face { font-family: "Coxa Serif"; font-style: normal; font-weight: 400; font-display: swap; src: url("../assets/fonts/CoxaSerif-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Coxa Serif"; font-style: italic; font-weight: 400; font-display: swap; src: url("../assets/fonts/CoxaSerif-Italic.woff2") format("woff2"); }
+@font-face { font-family: "Coxa Serif"; font-style: normal; font-weight: 700; font-display: swap; src: url("../assets/fonts/CoxaSerif-Bold.woff2") format("woff2"); }
+@font-face { font-family: "Coxa Serif"; font-style: italic; font-weight: 700; font-display: swap; src: url("../assets/fonts/CoxaSerif-BoldItalic.woff2") format("woff2"); }

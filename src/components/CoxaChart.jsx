@@ -26,10 +26,24 @@ function theme() {
   };
 }
 
+/* Quais pesos da fonte do texto já chegaram. A fonte da marca vem pela rede e pode terminar
+   de carregar depois do primeiro desenho; o canvas não se redesenha sozinho, e as medidas
+   dos rótulos ficariam as da fonte de reserva. */
+function fontesProntas() {
+  try {
+    if (!document.fonts) return '';
+    const familia = getComputedStyle(document.body).fontFamily;
+    return (document.fonts.check('12px ' + familia) ? 'n' : '-') + (document.fonts.check('bold 12px ' + familia) ? 'b' : '-');
+  } catch {
+    return '';
+  }
+}
+
 function assinatura() {
   if (typeof document === 'undefined') return '';
   const root = document.documentElement;
-  return (root.classList.contains('dark') ? 'escuro' : 'claro') + '|' + (root.getAttribute('data-coxa-layout') || '');
+  return (root.classList.contains('dark') ? 'escuro' : 'claro') + '|' + (root.getAttribute('data-coxa-layout') || '')
+    + '|' + fontesProntas();
 }
 
 function applyPalette(config, th) {
@@ -53,15 +67,22 @@ function applyPalette(config, th) {
 export function CoxaChart({ type, data, options, height = 260, ...rest }) {
   const canvasRef = useRef(null);
   const chartRef = useRef(null);
-  /* tema em uso (claro/escuro + layout): quando muda, o gráfico é refeito.
+  /* tema em uso (claro/escuro + layout + fonte carregada): quando muda, o gráfico é refeito.
      Só trocar os defaults e chamar update() não repinta eixos e legenda. */
   const [tema, setTema] = useState(assinatura);
   const temaAnterior = useRef(null);
 
   useEffect(() => {
-    const obs = new MutationObserver(() => setTema(assinatura()));
+    const conferir = () => setTema(assinatura());
+    const obs = new MutationObserver(conferir);
     obs.observe(document.documentElement, { attributes: true, attributeFilter: ['class', 'data-coxa-layout'] });
-    return () => obs.disconnect();
+    const fontes = document.fonts;
+    fontes?.addEventListener?.('loadingdone', conferir);
+    conferir();   /* a fonte pode ter chegado entre o primeiro desenho e este efeito */
+    return () => {
+      obs.disconnect();
+      fontes?.removeEventListener?.('loadingdone', conferir);
+    };
   }, []);
 
   useEffect(() => {
