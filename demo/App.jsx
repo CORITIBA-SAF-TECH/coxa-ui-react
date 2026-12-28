@@ -31,6 +31,7 @@ import { SecCampos, SecEscolha, SecConfirmar, SecResultado, SecCopiar } from './
 import { SecFiltros, SecPopover, SecAnexos, SecWizard, SecVersoes } from './sections/Elementos2.jsx';
 import { SecArvore, SecCarregamento } from './sections/Elementos3.jsx';
 import { SecIdioma } from './sections/Idioma.jsx';
+import { SecTipografia } from './sections/Tipografia.jsx';
 import { DocsGroup } from './DocsBlocks.jsx';
 import { TelaPainel, TelaTitulos, TelaNovo } from './exemplo/Exemplo.jsx';
 
@@ -55,6 +56,7 @@ const GRUPOS = [
       { id: 'instalacao', icon: 'download', label: 'Instalação', Sec: SecInstalacao },
       { id: 'layout', icon: 'layout', label: 'Layout e casca', Sec: SecLayout },
       { id: 'cores', icon: 'droplet', label: 'Cores e variáveis', Sec: SecCores },
+      { id: 'tipografia', icon: 'typography', label: 'Tipografia', Sec: SecTipografia },
       { id: 'icones', icon: 'icons', label: 'Ícones', Sec: SecIcones },
       { id: 'movimento', icon: 'wand', label: 'Movimento', Sec: SecMovimento }
     ]

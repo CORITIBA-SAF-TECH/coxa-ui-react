@@ -71,6 +71,10 @@ export function SecSobre() {
           O verde e o amarelo desta biblioteca vêm do escudo, e é por respeito à identidade do clube
           que o vermelho não aparece em nenhuma tela.
         </p>
+        <p className="docs-note">
+          As letras também são do clube: a interface é escrita em Coxa Sans, da família tipográfica
+          do Coritiba, que traz ainda a Coxa Serif para destaques. Veja em <a href="#tipografia">Tipografia</a>.
+        </p>
         <p className="sobre-texto" style={{ marginTop: 12 }}>
           Para saber mais sobre o clube, visite <a href="https://www.coritiba.com.br" target="_blank" rel="noopener noreferrer">coritiba.com.br</a>.
         </p>

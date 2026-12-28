@@ -172,6 +172,34 @@ npm run build   # gera dist/ (lib ES + UMD + CSS)
 --warning:    #d97706
 ```
 
+## Tipografia
+
+A biblioteca traz a família tipográfica do Coritiba, **Coxa Sans** e **Coxa Serif** (© 2026 Coritiba Foot Ball Club), já ligada pelo `style.css`: não há nada para instalar nem configurar no app.
+
+```css
+--font-sans:  "Coxa Sans", …      /* a fonte da interface inteira */
+--font-title: var(--font-sans);   /* títulos: h1 a h6, título da página, do modal e do drawer */
+--font-serif: "Coxa Serif", …     /* destaques */
+--font-mono:  …                   /* código e identificadores (fonte do sistema) */
+```
+
+- A Coxa Sans é o padrão de tudo, títulos incluídos. A Coxa Serif entra só onde o app pedir (`var(--font-serif)` ou `.text-serif`).
+- No CSS do app, use a variável (ou as classes `.text-sans`, `.text-serif` e `.text-mono`), nunca o nome da fonte.
+- Um app que prefira os títulos em Coxa Serif troca uma linha: `:root { --font-title: var(--font-serif); }`.
+- Pesos: Coxa Sans em 300, 400, 600, 700 e 900; Coxa Serif em 300, 400 e 700. Todos com itálico.
+- As fontes vão no pacote como arquivos (`dist/fonts/*.woff2`) e o `style.css` aponta para elas por caminho relativo. O empacotador do app (Vite, webpack) resolve sozinho, e o navegador só baixa os pesos que a tela usa. Para pré-carregar um peso: `import regular from 'coxa-ui-react/fonts/CoxaSans-Regular.woff2'`.
+- Nesta versão das fontes os algarismos não têm largura fixa (`font-variant-numeric: tabular-nums` não tem efeito): em colunas de valores, alinhe à direita.
+- As duas famílias trazem oito símbolos do clube, de `U+E000` a `U+E007`.
+
+Para trocar a versão das fontes na biblioteca:
+
+```bash
+pip install fonttools brotli
+python scripts/converter-fontes.py "<pasta com os OTF>"
+```
+
+O script grava os WOFF2 e o manifesto em `src/assets/fonts/` e os zips de download do playground em `demo/public/fontes/`.
+
 ## Repositório
 
 [github.com/CORITIBA-SAF-TECH/coxa-ui-react](https://github.com/CORITIBA-SAF-TECH/coxa-ui-react)
@@ -179,6 +207,16 @@ npm run build   # gera dist/ (lib ES + UMD + CSS)
 ## Changelog
 
 > **Atualizando da 0.1.0?** Veja o [guia de migração](MIGRACAO.md): a 1.x é compatível com a 0.1.0 (sem quebra de código); as mudanças são visuais e recursos novos opcionais.
+
+### v1.3.0
+
+Nenhuma classe ou prop mudou, mas **a letra muda ao atualizar**: a interface passa da fonte do sistema para a Coxa Sans, um pouco mais larga. Veja o [guia de migração](MIGRACAO.md).
+
+- **Fontes do clube**: a biblioteca traz a família tipográfica do Coritiba. A **Coxa Sans** é a fonte de toda a interface, títulos incluídos; a **Coxa Serif** fica disponível para destaques. Vêm ligadas pelo `style.css`, sem nada para instalar ou configurar
+- **Variáveis e classes**: `--font-serif` e `--font-title` (novas), `--font-sans` (agora Coxa Sans); classes `.text-sans` e `.text-serif`
+- **Arquivos no pacote**: os WOFF2 vão em `dist/fonts/`, fora do CSS, e o navegador só baixa os pesos que a tela usa. Também dá para importar um a um por `coxa-ui-react/fonts/*`
+- **`CoxaChart`**: o gráfico é refeito quando a fonte termina de carregar, para os rótulos saírem com as medidas certas
+- **Playground**: seção "Tipografia", com as duas famílias, os pesos, os símbolos do clube e o download dos arquivos OTF
 
 ### v1.2.0
 
